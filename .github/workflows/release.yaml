@@ -28,7 +28,7 @@ jobs:
     environment: ${{ inputs.environment }}
     steps:
       - name: Clone ${{ inputs.repository }}
-        uses: actions/checkout@v4
+        uses: actions/checkout@v4.4.0
         with:
           repository: ${{ inputs.repository }}
       - name: Release
